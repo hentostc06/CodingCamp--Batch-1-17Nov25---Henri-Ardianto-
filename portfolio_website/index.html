@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Company Profile - Mini Project</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">Logo RevoU<span class="dot">.</span></div>
+      <nav class="nav">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#our-profile" class="nav-link">Our Profile</a>
+        <a href="#message-us" class="nav-link">Message Us</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <h1 id="greeting">Hi Henri Ardianto, Welcome to Website</h1>
+          <p class="hero-sub">Ini adalah latihan pertama.</p>
+        </div>
+        <div class="hero-right banner-box">
+        </div>
+      </div>
+    </section>
+    <section id="our-profile" class="profile-section">
+      <div class="container">
+        <h2 class="section-title">Our Headquarter</h2>
+        <p class="muted">Meet our team at</p>
+
+        <div class="team-grid">
+          <article class="team-card">
+            <div class="avatar">J</div>
+            <p class="role">Jakarta</p>
+          </article>
+
+          <article class="team-card">
+            <div class="avatar">B</div>
+            <p class="role">Bandung</p>
+          </article>
+
+          <article class="team-card">
+            <div class="avatar">S</div>
+            <p class="role">Surabaya</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="message-us" class="message-section">
+      <div class="container message-grid">
+        <div class="message-form-box">
+          <h2>Message Us</h2>
+          <form id="contactForm" novalidate>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" />
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" />
+
+            <label for="phone">Phone Number</label>
+            <input id="phone" name="phone" type="tel" placeholder="0812xxxxxxx" />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your message"></textarea>
+
+            <button type="submit" class="btn">Submit</button>
+            <div id="formError" class="form-error" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <aside class="contact-info">
+          <div class="contact-card">
+            <h3>Contact Info</h3>
+            <p><strong>Office:</strong> Jl. Alam Sutera No. 1</p>
+            <p><strong>Phone:</strong> +62 813 8987 6383</p>
+            <p><strong>Email:</strong> henriardianto12@gmail.com</p>
+          </div>
+
+          <div class="submitted-output" id="submittedOutput" aria-live="polite">
+            <h4>Submitted Data</h4>
+            <div class="no-data">No submission yet.</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Company. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

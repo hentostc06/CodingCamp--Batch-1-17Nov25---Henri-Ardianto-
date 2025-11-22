@@ -1,0 +1,179 @@
+/* css/style.css */
+/* Single CSS file for entire project (as required) */
+
+/* RESET / BASE */
+:root{
+  --bg: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --accent: #0b5ed7; /* blue-ish accent to give subtle structure like mockup */
+  --card: #f8fafc;
+  --border: #e6e9ee;
+  --radius: 8px;
+  --container-max: 1000px;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.4;
+}
+
+/* CONTAINER */
+.container{
+  width:90%;
+  max-width:var(--container-max);
+  margin:0 auto;
+}
+
+/* HEADER / NAV */
+.site-header{
+  border-bottom:1px solid var(--border);
+  background: #fff;
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px 0;
+}
+.brand{
+  font-weight:700;
+  font-size:18px;
+}
+.brand .dot{ color:var(--accent); margin-left:4px; }
+
+.nav{
+  display:flex;
+  gap:16px;
+}
+.nav-link{
+  text-decoration:none;
+  color:var(--muted);
+  font-weight:600;
+  font-size:14px;
+}
+.nav-link:hover{ color:var(--text)}
+
+/* HERO / BANNER */
+.hero{
+  padding:24px 0;
+}
+.hero-inner{
+  display:grid;
+  grid-template-columns: 1fr 380px;
+  gap:20px;
+  align-items:start;
+  min-height:220px;
+}
+.hero-left h1{
+  font-size:22px;
+  margin:6px 0;
+}
+.hero-sub{ color:var(--muted); margin-top:6px; }
+
+.banner-box{
+  height:180px;
+  border:1px solid var(--border);
+  border-radius:6px;
+  background:linear-gradient(180deg,#ffffff,#fbfdff);
+}
+
+/* PROFILE SECTION */
+.profile-section{ padding:28px 0; }
+.section-title{ margin:8px 0 4px; font-size:18px; }
+.muted{ color:var(--muted); margin-bottom:14px; }
+
+.team-grid{
+  display:flex;
+  gap:24px;
+  align-items:center;
+  justify-content:flex-start;
+  margin-top:12px;
+}
+.team-card{
+  text-align:center;
+  width:160px;
+}
+.avatar{
+  width:88px;
+  height:88px;
+  border-radius:50%;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  font-size:28px;
+  font-weight:700;
+  background:#fff;
+  border:1px solid var(--border);
+  margin-bottom:10px;
+  color:var(--accent);
+  box-shadow: 0 1px 0 rgba(0,0,0,0.03);
+}
+.role{ color:var(--muted); font-size:13px; }
+
+/* MESSAGE SECTION */
+.message-section{ padding:28px 0; border-top:1px solid var(--border); border-bottom:1px solid var(--border); }
+.message-grid{
+  display:grid;
+  grid-template-columns: 1fr 320px;
+  gap:20px;
+  align-items:start;
+}
+.message-form-box{ background:var(--card); padding:18px; border-radius:8px; border:1px solid var(--border); }
+.message-form-box h2{ margin:0 0 12px 0; }
+label{ display:block; font-size:13px; margin-top:10px; color:var(--muted); }
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea{
+  width:100%;
+  padding:10px 12px;
+  margin-top:6px;
+  border:1px solid var(--border);
+  border-radius:6px;
+  font-size:14px;
+  background:#fff;
+}
+textarea{ resize:vertical; min-height:96px; }
+
+.btn{
+  margin-top:12px;
+  display:inline-block;
+  padding:10px 16px;
+  border-radius:6px;
+  border:0;
+  background:var(--accent);
+  color:#fff;
+  font-weight:700;
+  cursor:pointer;
+}
+.form-error{ margin-top:10px; color:#b91c1c; font-size:13px; }
+
+/* CONTACT INFO & SUBMITTED OUTPUT */
+.contact-info{ display:flex; flex-direction:column; gap:12px; }
+.contact-card{ background:#fff; padding:12px; border:1px solid var(--border); border-radius:6px; }
+.submitted-output{ background:#fff; padding:12px; border:1px dashed var(--border); border-radius:6px; min-height:120px; }
+.submitted-output h4{ margin-top:0; }
+.submitted-output .no-data{ color:var(--muted); }
+
+/* FOOTER */
+.site-footer{ padding:18px 0; text-align:center; color:var(--muted); font-size:13px; }
+
+/* RESPONSIVE */
+@media (max-width:880px){
+  .hero-inner{ grid-template-columns:1fr; }
+  .message-grid{ grid-template-columns: 1fr; }
+  .team-grid{ justify-content:space-between; gap:12px; }
+  .avatar{ width:72px; height:72px; font-size:22px; }
+  .header-inner{ padding:10px 0; }
+  .nav{ display:none; }
+}
